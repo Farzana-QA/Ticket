@@ -26,6 +26,10 @@ def test_calculate_raises_value_error_for_negative_age() -> None:
         (12,50),
         (13,100),
         (64,100),
+        (66,80),
+        (71,80),
+        (81,80),
+        (91,80)
     ],
 )
 def test_calculate_at_price_boundary(age: int, expected_price: int) -> None:
